@@ -1,0 +1,27 @@
+{
+ "seed": 42,
+ "n_eval": 300,
+ "ko_total": 17622,
+ "ko_excluded_same_text_as_eval": 300,
+ "eval_texts_found_in_ko": 300,
+ "ko_excluded_length": 0,
+ "ko_excluded_duplicate_text": 741,
+ "en_total": 900000,
+ "en_excluded_same_text_as_eval_translation": 2,
+ "en_sampled": 30000,
+ "n_prompt_dev": {
+  "total": 50,
+  "ko": 50
+ },
+ "n_val": {
+  "total": 2000,
+  "en": 1289,
+  "ko": 711
+ },
+ "n_train": {
+  "total": 44531,
+  "en": 28711,
+  "ko": 15820
+ },
+ "leak_check": "train·val·prompt_dev와 평가셋(원문, 번역문) 사이에 같은 글 0건"
+}
