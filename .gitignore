@@ -24,3 +24,15 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# v3: 리뷰 원문·작성자 정보는 올리지 않는다 (WORK_ORDER 규칙 6)
+data/
+analysis_v2/data/
+analysis_v3_llm/data/
+analysis_v3_llm/eval_set/labeling_sheet.csv
+analysis_v3_llm/eval_set/answer_key_*.csv
+analysis_v3_llm/private/
+analysis_v3_llm/checkpoints/
+*.safetensors
+*.log
+.pytest_cache/
